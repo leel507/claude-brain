@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Session A writes a decision into the memory repo. Session B starts, the hook injects the phase table, session B already knows the decision.">
+<rect width="900" height="300" fill="#ffffff"/>
+<g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" fill="#191919">
+<text x="24" y="36" font-size="20" font-weight="600">One memory, every session</text>
+<text x="24" y="58" font-size="13" fill="#666666">A decision is written once, the next session receives it at start.</text>
+<rect x="24" y="96" width="220" height="110" rx="8" fill="#f2f2f2" stroke="#d0d0d0"/>
+<text x="40" y="126" font-size="15" font-weight="600">Session A (any machine)</text>
+<text x="40" y="150" font-size="13" fill="#444">Owner decides:</text>
+<text x="40" y="170" font-size="13" fill="#444">"image jobs move to a server"</text>
+<text x="40" y="192" font-size="13" fill="#444">Writes row + topic file, commits</text>
+<rect x="340" y="76" width="220" height="150" rx="8" fill="#e8f1fc" stroke="#257de0"/>
+<text x="356" y="106" font-size="15" font-weight="600">Memory repo (git)</text>
+<text x="356" y="130" font-size="13" fill="#444">CORE.md   rules</text>
+<text x="356" y="150" font-size="13" fill="#444">INDEX.md   question → file</text>
+<text x="356" y="170" font-size="13" fill="#444">CURRENT.md   phase table</text>
+<text x="356" y="190" font-size="13" fill="#444">topic/*.md   details</text>
+<text x="356" y="210" font-size="13" fill="#444">scripts   lint + start hook</text>
+<rect x="656" y="96" width="220" height="110" rx="8" fill="#f2f2f2" stroke="#d0d0d0"/>
+<text x="672" y="126" font-size="15" font-weight="600">Session B (later)</text>
+<text x="672" y="150" font-size="13" fill="#444">Start hook injects the</text>
+<text x="672" y="170" font-size="13" fill="#444">phase table (about 800 tokens)</text>
+<text x="672" y="192" font-size="13" fill="#444">Knows the decision at once</text>
+<g stroke="#257de0" stroke-width="2" fill="none"><path d="M244 151 H336"/><path d="M336 151 l-9 -5 m9 5 l-9 5"/><path d="M560 151 H652"/><path d="M652 151 l-9 -5 m9 5 l-9 5"/></g>
+<text x="250" y="140" font-size="12" fill="#666666">write + commit</text>
+<text x="568" y="140" font-size="12" fill="#666666">read at start</text>
+<text x="24" y="270" font-size="12" fill="#666666">Without the write step in the same session, the decision exists only in a chat and the next session cannot know it.</text>
+</g></svg>

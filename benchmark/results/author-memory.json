@@ -1,0 +1,18 @@
+{
+ "chars_all": 380519,
+ "chars_start": 26300,
+ "chars_hook": 3084,
+ "files": 60,
+ "totals": {
+  "all": 380519,
+  "search_all": 180346,
+  "search_best": 96653,
+  "structure": 30604,
+  "structure_conservative": 52549,
+  "questions": 16,
+  "answerable": 16,
+  "keywords_in_start": 12,
+  "answered_by_hook": 3
+ },
+ "note": "Aggregates from the author's private memory. Questions and contents are not published."
+}

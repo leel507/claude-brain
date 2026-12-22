@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 398" width="900" height="398" role="img" aria-label="How much text must a fresh session read?. Read everything: 95k tokens; Search only, open all hits: 45k tokens; Search only, open best hit: 24k tokens; Structure, conservative: 13k tokens; Structure, optimistic: 7.7k tokens">
+<rect width="900" height="398" fill="#ffffff"/>
+<text x="24" y="40" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#191919">How much text must a fresh session read?</text>
+<text x="24" y="64" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#666666">Total for 16 questions against a memory of 60 files (lower is better)</text>
+<line x1="270" y1="84" x2="270" y2="346" stroke="#e3e3e3"/>
+<text x="258" y="114.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#191919">Read everything</text>
+<rect x="270" y="96" width="480.0" height="26" rx="4" fill="#9a9a9a"/>
+<text x="760.0" y="114.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#191919">95k tokens</text>
+<text x="258" y="162.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#191919">Search only, open all hits</text>
+<rect x="270" y="144" width="227.5" height="26" rx="4" fill="#9a9a9a"/>
+<text x="507.5" y="162.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#191919">45k tokens</text>
+<text x="258" y="210.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#191919">Search only, open best hit</text>
+<rect x="270" y="192" width="121.9" height="26" rx="4" fill="#9a9a9a"/>
+<text x="401.9" y="210.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#191919">24k tokens</text>
+<text x="258" y="258.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#191919">Structure, conservative</text>
+<rect x="270" y="240" width="66.3" height="26" rx="4" fill="#257de0"/>
+<text x="346.3" y="258.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#191919">13k tokens</text>
+<text x="258" y="306.0" text-anchor="end" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#191919">Structure, optimistic</text>
+<rect x="270" y="288" width="38.6" height="26" rx="4" fill="#257de0"/>
+<text x="318.6" y="306.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#191919">7.7k tokens</text>
+<text x="24" y="374" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#666666">Tokens ≈ characters ÷ 4. Counts text read, not answer quality. Ideal navigation assumed.</text></svg>

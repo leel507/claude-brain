@@ -1,0 +1,17 @@
+{
+ "chars_all": 4087,
+ "chars_start": 2009,
+ "chars_hook": 988,
+ "files": 7,
+ "totals": {
+  "all": 4087,
+  "search_all": 2887,
+  "search_best": 2078,
+  "structure": 2336,
+  "structure_conservative": 2995,
+  "questions": 6,
+  "answerable": 6,
+  "keywords_in_start": 3,
+  "answered_by_hook": 2
+ }
+}
